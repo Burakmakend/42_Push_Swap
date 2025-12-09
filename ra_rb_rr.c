@@ -6,7 +6,7 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 03:01:52 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/04 03:02:20 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/08 22:01:53 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 static void	rotate(struct s_num_box **stack)
 {
-	struct s_num_box	*last_node;
+	struct s_num_box	*last;
 	struct s_num_box	*tmp;
 
 	if (!stack || !(*stack) || !(*stack)->next_box)
@@ -22,9 +22,9 @@ static void	rotate(struct s_num_box **stack)
 	tmp = *stack;
 	*stack = (*stack)->next_box;
 	(*stack)->prev_box = NULL;
-	last_node = find_last_box(*stack);
-	last_node->next_box = tmp;
-	tmp->prev_box = last_node;
+	last = find_last_box(*stack);
+	last->next_box = tmp;
+	tmp->prev_box = last;
 	tmp->next_box = NULL;
 }
 

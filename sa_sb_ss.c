@@ -6,7 +6,7 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 02:40:26 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/04 02:55:43 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/09 00:04:29 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,6 +38,7 @@ void	sb(struct s_num_box **stack_b)
 	change_top(*stack_b);
 	write(1, "sb\n", 3);
 }
+
 void	ss(struct s_num_box **stack_a, struct s_num_box **stack_b)
 {
 	change_top(*stack_a);

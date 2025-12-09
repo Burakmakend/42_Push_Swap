@@ -6,11 +6,24 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 03:15:07 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/04 03:15:40 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/08 23:46:36 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+int	stack_len(struct s_num_box *stack)
+{
+	int	count;
+
+	count = 0;
+	while (stack)
+	{
+		count++;
+		stack = stack->next_box;
+	}
+	return (count);
+}
 
 int	is_sorted(struct s_num_box *stack)
 {

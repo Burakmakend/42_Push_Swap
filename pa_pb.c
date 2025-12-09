@@ -6,7 +6,7 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 02:59:31 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/04 03:00:23 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/09 00:04:29 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,36 +14,34 @@
 
 static void	push(struct s_num_box **dest, struct s_num_box **src)
 {
-	struct s_num_box	*node_to_move;
+	struct s_num_box	*tmp;
 
-	if (!(*src)) 
+	if (!(*src))
 		return ;
-	
-	node_to_move = *src; 
-	*src = (*src)->next_box; 
-
-	if (*src) 
+	tmp = *src;
+	*src = (*src)->next_box;
+	if (*src)
 		(*src)->prev_box = NULL;
-
-	node_to_move->prev_box = NULL; 
-	
-	if (!(*dest)) 
+	tmp->prev_box = NULL;
+	if (!(*dest))
 	{
-		*dest = node_to_move;
-		node_to_move->next_box = NULL;
+		*dest = tmp;
+		tmp->next_box = NULL;
 	}
-	else 
+	else
 	{
-		node_to_move->next_box = *dest; 
-		(*dest)->prev_box = node_to_move; 
-		*dest = node_to_move; 
+		tmp->next_box = *dest;
+		(*dest)->prev_box = tmp;
+		*dest = tmp;
 	}
 }
+
 void	pa(struct s_num_box **stack_a, struct s_num_box **stack_b)
 {
 	push(stack_a, stack_b);
 	write(1, "pa\n", 3);
 }
+
 void	pb(struct s_num_box **stack_a, struct s_num_box **stack_b)
 {
 	push(stack_b, stack_a);
