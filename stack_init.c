@@ -6,10 +6,11 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 02:01:55 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 05:49:59 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:26:41 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <stdlib.h>
 #include "push_swap.h"
 
 static void	free_split(char **args)

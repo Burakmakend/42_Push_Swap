@@ -6,11 +6,13 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 03:01:52 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/08 22:01:53 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:28:26 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <unistd.h>
+#include <stdlib.h>
 
 static void	rotate(struct s_num_box **stack)
 {

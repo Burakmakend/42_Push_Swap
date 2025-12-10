@@ -6,10 +6,11 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 02:59:31 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 00:04:29 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:26:41 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <unistd.h>
 #include "push_swap.h"
 
 static void	push(struct s_num_box **dest, struct s_num_box **src)

@@ -6,11 +6,12 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 03:30:46 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 00:06:42 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:29:10 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <stdlib.h>
 
 static struct s_num_box	*find_min(struct s_num_box *stack)
 {

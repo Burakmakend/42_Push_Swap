@@ -6,11 +6,12 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 03:29:49 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 04:31:52 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:28:59 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <stdlib.h>
 
 void	current_index(struct s_num_box *stack)
 {

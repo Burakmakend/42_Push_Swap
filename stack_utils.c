@@ -6,10 +6,12 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/03 23:39:15 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 04:30:41 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:26:41 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <stdlib.h>
+#include <unistd.h>
 #include "push_swap.h"
 
 struct s_num_box	*make_box(int number)

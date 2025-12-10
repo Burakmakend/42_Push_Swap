@@ -6,11 +6,12 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 03:17:01 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/08 23:49:24 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 03:59:46 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include "stdlib.h"
 
 int	main(int argc, char **argv)
 {

@@ -6,11 +6,11 @@
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 04:00:16 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 00:09:27 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:27:20 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include <stdlib.h>
 
 static int	count_words(char const *s, char c)
 {

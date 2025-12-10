@@ -1,15 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   sa_sb_ss.c                                         :+:      :+:    :+:   */
+/*   sa_sb.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: burozdem <burozdem@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 02:40:26 by burozdem          #+#    #+#             */
-/*   Updated: 2025/12/09 00:04:29 by burozdem         ###   ########.fr       */
+/*   Updated: 2025/12/10 02:26:41 by burozdem         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <unistd.h>
 #include "push_swap.h"
 
 static void	change_top(struct s_num_box *stack)
@@ -37,11 +38,4 @@ void	sb(struct s_num_box **stack_b)
 {
 	change_top(*stack_b);
 	write(1, "sb\n", 3);
-}
-
-void	ss(struct s_num_box **stack_a, struct s_num_box **stack_b)
-{
-	change_top(*stack_a);
-	change_top(*stack_b);
-	write(1, "ss\n", 3);
 }
